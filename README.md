@@ -20,6 +20,10 @@ awk -F: '$3 >= 1000 {print $1}' /etc/passwd
 ## Espacio utilizado por cada carpeta
 ````
 du -sm * > listado.txt
+
+
+listar solo directorios 
+ls -ld */
 ````
 
 ## Borrar archivos recursivamente filtrando con comodin
