@@ -30,6 +30,8 @@ ls -ld */
 ````
 cd /var/www/html/public_html/
 find . -name *.txt -delete
+ find /var/www/servidor20/erpfactronica/public/erp/home -type f -name "*.xml" -delete
+ find /var/www -type f -name "PDF*.png" -delete
 ````
 
 ## Comprimir y Descomprimir Archivos .tar.gz:
